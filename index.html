@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Task Manager</h1>
+
+        <div class="task-form">
+
+            <input type="text" id="title" placeholder="Task Title">
+
+            <textarea id="description" placeholder="Task Description"></textarea>
+
+            <input type="date" id="dueDate">
+
+            <select id="priority">
+                <option value="">Select Priority</option>
+                <option value="Low">Low</option>
+                <option value="Medium">Medium</option>
+                <option value="High">High</option>
+            </select>
+
+            <select id="status">
+    <option value="">Select Status</option>
+    <option value="Pending">Pending</option>
+    <option value="In Progress">In Progress</option>
+    <option value="Completed">Completed</option>
+    </select>
+
+            <button id="addBtn">Add Task</button>
+
+        </div>
+
+        <div class="filters">
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Search task..."
+            >
+
+            <select id="filter">
+                <option value="All">All Priority</option>
+                <option value="Low">Low</option>
+                <option value="Medium">Medium</option>
+                <option value="High">High</option>
+            </select>
+
+            <select id="statusFilter">
+    <option value="All">All Status</option>
+    <option value="Pending">Pending</option>
+    <option value="In Progress">In Progress</option>
+    <option value="Completed">Completed</option>
+    </select>
+
+        </div>
+
+        <div class="task-stats">
+    <div>
+        <h3>Total Tasks</h3>
+        <p id="totalTasks">0</p>
+    </div>
+
+    <div>
+        <h3>Pending</h3>
+        <p id="pendingTasks">0</p>
+    </div>
+
+    <div>
+        <h3>In Progress</h3>
+        <p id="progressTasks">0</p>
+    </div>
+
+    <div>
+        <h3>Completed</h3>
+        <p id="completedTasks">0</p>
+    </div>
+    </div>
+
+        <div id="taskList"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
